@@ -1,0 +1,323 @@
+---
+title: "Collaboration Network Analysis"
+date: "2025-12-18"
+output: pdf_document
+---
+
+```{r echo=FALSE, include=FALSE, message=FALSE, warning=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+# Load required libraries
+library(igraph) # for generation of graph
+library(visNetwork) # for generation of interactive graph
+library(jsonlite) # for loading JSON data
+library(dplyr) # for displaying the data in tabular format and wrangling it easily
+library(tidyr) # for manipulating the data
+library(scales)  # for rescaling node sizes
+library(ggplot2)
+library(maps)
+```
+
+
+```{r}
+author_details <- jsonlite::fromJSON("~/Desktop/mine/playground/heat_exposure_author_details_reducted.json")
+```
+
+```{r}
+all_authors <- unique(unlist(lapply(author_details, function(paper) paper$author_name)))
+cat("Total unique authors:", length(all_authors), "\n")
+```
+
+# Build co-authorship edge list
+```{r}
+edges <- bind_rows(
+  lapply(names(author_details), function(doi) {
+    authors <- author_details[[doi]]$author_name
+    authors <- authors[!is.na(authors) & authors != ""]  # only consider non-empty authors
+    paper_domain <- author_details[[doi]]$primary_domain[1] # it is sufficient to get the domain from the first author as all the authors that collaborate on the paper have the same domain.
+    if (length(authors) > 1) {
+      # expand grid performs a cartesian product of the provided sets. For example, it will generate a set that links all primary authors to all other authors that participated in that paper
+      expand_grid(from = authors, to = authors) %>%
+        # filter is yields subset of the dataframe, retaining only rows that satisfy the condition. An author should not have a link to herself.
+        filter(from < to) %>%
+        mutate(
+          doi = doi,
+          domain = paper_domain
+        )      # keep paper a erence and domain in the resultant dataframe
+    } else {
+      # No need to build edges if the paper was written by only 1 author
+      NULL
+    }
+  })
+)
+
+cat("Unique co-authorship pairs:", nrow(edges), "\n")
+```
+# Create igraph object (undirected, simple graph)
+```{r}
+coauthorship_graph <- graph_from_data_frame(
+  d = edges,
+  vertices = all_authors,
+  directed = FALSE
+)
+
+cat("Final graph - Nodes:", vcount(coauthorship_graph), "\n")
+cat("Final graph - Edges:", ecount(coauthorship_graph), "\n")
+```
+# Compute network statistics (using explicit igraph:: to avoid masking)
+```{r}
+components <- igraph::components(coauthorship_graph)
+largest_comp_id <- which.max(components$csize)
+
+V(coauthorship_graph)$degree <- igraph::degree(coauthorship_graph)
+V(coauthorship_graph)$betweenness <- igraph::betweenness(coauthorship_graph)
+V(coauthorship_graph)$component <- components$membership
+V(coauthorship_graph)$in_largest <- components$membership == largest_comp_id
+
+# Summary
+cat("Number of connected components:", components$no, "\n")
+cat("Size of largest component:", max(components$csize), "authors\n")
+```
+
+# Display top authors by centralities measure and Mapping research cluster/communities
+```{r}
+# Degree = number of co-authorship links per author
+author_degree <- degree(coauthorship_graph, mode = "all")
+author_degree_df <- data.frame(
+  Author = V(coauthorship_graph)$name,
+  Degree = author_degree
+)
+```
+
+```{r}
+# Community Detection
+# Using Louvain method (common for co-authorship networks)
+communities <- cluster_louvain(coauthorship_graph)
+membership <- membership(communities)
+author_communities_df <- data.frame(Author = V(coauthorship_graph)$name,Community =membership)
+```
+
+
+```{r}
+# Betweenness Centrality
+# Identifies authors who act as bridges between groups
+author_betweenness <- betweenness(coauthorship_graph, directed = FALSE)
+author_betweenness_df <- data.frame(
+  Author = V(coauthorship_graph)$name,
+  Betweenness = author_betweenness
+)
+```
+
+
+```{r}
+# Combine results into one summary table
+author_metrics <- data.frame(
+  Author = V(coauthorship_graph)$name,
+  Degree = author_degree,
+  Community = membership,
+  Betweenness = author_betweenness
+)
+
+
+# Inspect top authors by each metric
+head(author_metrics[order(-author_metrics$Degree), ])       # Top hubs
+head(author_metrics[order(-author_metrics$Betweenness), ]) # Top bridges
+```
+# Calculate modularoty score
+```{r}
+communities <- cluster_louvain(coauthorship_graph, weights=NA)
+
+modularity_score <- modularity(
+  coauthorship_graph,
+  membership(communities)
+)
+
+modularity_score
+```
+
+
+```{r}
+# Plot of communities 
+plot(
+  communities, 
+  coauthorship_graph, 
+  vertex.size = author_degree*0.3, 
+  vertex.label = NA, 
+  main = "Co-authorship Communities"
+)
+```
+
+# Prepare data for visNetwork
+```{r}
+# Define the nodes
+nodes <- data.frame(
+  id = V(coauthorship_graph)$name,
+  label = V(coauthorship_graph)$name,
+  title = paste0("<b>", V(coauthorship_graph)$name, "</b><br>",
+                 "Degree: ", V(coauthorship_graph)$degree, "<br>",
+                 "Betweenness: ", round(V(coauthorship_graph)$betweenness, 1)),
+  value = V(coauthorship_graph)$degree,  # controls node size in visNetwork
+  group = ifelse(V(coauthorship_graph)$in_largest, "Main Component", "Isolated"),
+  stringsAsFactors = FALSE
+)
+
+# Rescale size for better visuals
+nodes$size <- rescale(nodes$value, to = c(12, 40))
+
+# Color: orange for main component, gray for others
+nodes$color.background <- ifelse(nodes$group == "Main Component", "#FF7F00", "red")
+nodes$color.border <- ifelse(nodes$group == "Main Component", "#CC6600", "black")
+nodes$color.highlight <- "#FF4500"
+nodes$color.hover <- "#FFB366"
+
+# Edges
+vis_edges <- get.data.frame(coauthorship_graph, "edges")
+vis_edges$width <- 1.5
+vis_edges$smooth <- FALSE
+
+# Define the colors that will represent all the domains. 4 unique domains are represented in the papers. This is what makes it possible to define the palette manually. Otherwise, it would have been necessary to use a dynamic function to generate the palette. 
+domain_palette <- c(
+  "Physical Sciences" = "#2B7CE9", # Blue
+  "Health Sciences"   = "#FB7E81", # Red
+  "Social Sciences"   = "#7BE141", # Green
+  "Life Sciences"     = "#FFA500"  # Orange
+)
+
+vis_edges <- vis_edges %>%
+  mutate(
+    color = domain_palette[domain], # Map domain to color
+    width = 1.5,
+    smooth = FALSE
+)
+```
+```{r}
+# Define the legend to explain the colours used for different domains
+edge_legend <- data.frame(
+  label = names(domain_palette),
+  color = unname(domain_palette),
+  font.align = "middle"
+)
+
+# Generate interactive network visualization
+visNetwork(nodes, vis_edges, height = "800px", width = "100%") %>%
+  visIgraphLayout(layout = "layout_with_fr", randomSeed = 123) %>%
+  visNodes(
+    shape = "dot",
+    shadow = TRUE,
+    font = list(size = 14, color = "black", background = "white")
+  ) %>%
+  visEdges(
+    smooth = list(enabled = TRUE, type = "cubicBezier"),
+    color = list(color = "rgba(150,150,150,0.6)", highlight = "#FF4500"),
+    width = 1.5
+  ) %>%
+  visOptions(
+    highlightNearest = list(
+      enabled = TRUE,
+      degree = 1,
+      hover = TRUE
+    ),
+    nodesIdSelection = list(
+      enabled = TRUE,
+      style = 'width: 300px; height: 34px;'
+    ),
+    selectedBy = list(
+      variable = "group",
+      style = 'width: 200px; height: 34px;'
+    )
+  ) %>%
+  visInteraction(
+    navigationButtons = TRUE,
+    hover = TRUE,
+    tooltipStyle = 'position: fixed; visibility: hidden; padding: 8px; background-color: rgba(0, 0, 0, 0.85); color: white; font-size: 14px; font-family: Arial; border-radius: 5px; border: 2px solid orange;',
+    zoomView = TRUE,
+    dragNodes = TRUE,
+    dragView = TRUE
+  ) %>%
+  visPhysics(
+    solver = "forceAtlas2Based",
+    forceAtlas2Based = list(gravitationalConstant = -50),
+    stabilization = list(iterations = 2000),
+    timestep = 0.8
+  ) %>%
+  #visLegend(width = 0.1, position = "right", main = "Legend") %>%
+  visLegend(
+    enabled = TRUE,
+    useGroups = FALSE,         # This shows the "Main Component" vs "Isolated" nodes
+    addEdges = edge_legend,   # This adds our domain colors as edge examples
+    width = 0.2,
+    position = "right",
+    main = list(text = "Network Key", style = "font-family:Arial;font-weight:bold;font-size:18px;")
+  ) %>%
+  visExport(type = "png", name = "coauthorship_network", label = "Download network")
+```
+
+
+# Generate geographic collaboration mapping
+```{r}
+# Define specific coordinates
+
+country_coords <- data.frame(
+  country_code = c('US', 'IT', 'CN', 'DE', 'LB', 'GB', 'ES', 'NP', 'PR', 'SE', 'GR', 'AT', 'AU', 'NO', 'KW', 'PT', 'IN', 'DK', 'CY', 'SG', 'EG', 'KE', 'ZA', 'CH', 'FR', 'NL', 'BE'),
+  lon = c(-95, 12.5, 104, 10.5, 35.8, -3.4, -3.7, 84.1, -66.5, 18.6, 21.8, 14.5, 133, 8.4, 47.4, -8.2, 78.9, 9.5, 33.4, 103.8, 30.8, 37.8, 22.9, 8.2, 2.2, 5.2, 4.4), 
+  lat = c(37, 41.8, 35.8, 51.1, 33.8, 54.3, 40.4, 28.3, 18.2, 60.1, 39.0, 47.5, -25.2, 60.4, 29.3, 39.3, 20.5, 56.2, 35.1, 1.3, 26.8, -1.2, -30.5, 46.8, 46.2, 52.1, 50.5),
+  stringsAsFactors = FALSE
+)
+
+```
+
+
+```{r}
+# Extract map arcs
+map_arcs_list <- lapply(names(author_details), function(doi) {
+  dom <- author_details[[doi]]$primary_domain[1]
+  inst_data <- author_details[[doi]]$institutions
+  if (is.list(inst_data)) {
+    flat_inst <- unlist(inst_data)
+    codes <- unique(as.character(flat_inst[grepl("country_code", names(flat_inst))]))
+    codes <- codes[!is.na(codes) & codes != ""]
+    if (length(codes) >= 2) {
+      pairs <- as.data.frame(t(combn(sort(codes), 2)))
+      pairs$domain <- dom
+      return(pairs)
+    }
+  }
+  return(NULL)
+})
+
+map_arcs <- bind_rows(map_arcs_list)
+```
+
+
+```{r}
+# Create and Save the Map
+
+if (exists("map_arcs") && nrow(map_arcs) > 0) {
+  map_arcs <- map_arcs %>%
+    inner_join(country_coords, by = c("V1" = "country_code")) %>%
+    inner_join(country_coords, by = c("V2" = "country_code"), suffix = c(".x", ".y"))
+
+  world_map <- map_data("world")
+  
+  geo_plot <- ggplot() +
+    # Dark Mode Theme
+    theme(panel.background = element_rect(fill = "#1a1a1a"),
+          plot.background = element_rect(fill = "#1a1a1a"),
+          panel.grid = element_blank(),
+          legend.background = element_rect(fill = "#1a1a1a"),
+          legend.text = element_text(color = "white"),
+          legend.title = element_text(color = "white"),
+          plot.title = element_text(color = "white", size = 16, face = "bold", hjust = 0.5)) +
+    geom_polygon(data = world_map, aes(x = long, y = lat, group = group), fill = "#333333", color = "#444444", linewidth = 0.1) +
+    geom_curve(data = map_arcs, aes(x = lon.x, y = lat.x, xend = lon.y, yend = lat.y, color = domain), curvature = 0.3, alpha = 0.6, linewidth = 1.2) +
+    geom_point(data = country_coords, aes(x = lon, y = lat), color = "white", size = 2, alpha = 0.8) +
+    geom_text(data = country_coords, aes(x = lon, y = lat, label = country_code), vjust = -1.5, size = 3, fontface = "bold", color = "#cccccc") +
+    scale_color_manual(values = domain_palette) +
+    labs(title = "Global Research Collaboration Map", color = "Domain")
+
+  ggsave("global_collaboration_map_dark.png", geo_plot, width = 14, height = 8, dpi = 300)
+  utils::browseURL("global_collaboration_map_dark.png")
+}
+```

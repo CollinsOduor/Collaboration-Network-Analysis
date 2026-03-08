@@ -1,0 +1,5079 @@
+{
+    "10.1007/s40572-025-00481-y": [
+        {
+            "author_name": "Lena van Selm",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210148332",
+                    "display_name": "Barcelona Institute for Global Health",
+                    "ror": "https://ror.org/03hjgt059",
+                    "country_code": "ES",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210148332",
+                        "https://openalex.org/I4387153040"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I71999127",
+                    "display_name": "Universitat de Barcelona",
+                    "ror": "https://ror.org/021018s57",
+                    "country_code": "ES",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I71999127"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210095713",
+                    "display_name": "Departament de Salut",
+                    "ror": "https://ror.org/00nyrjc53",
+                    "country_code": "ES",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I157913058",
+                        "https://openalex.org/I4210095713"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sarah Williams",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210148332",
+                    "display_name": "Barcelona Institute for Global Health",
+                    "ror": "https://ror.org/03hjgt059",
+                    "country_code": "ES",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210148332",
+                        "https://openalex.org/I4387153040"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Francesca de\u2019Donato",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210091363",
+                    "display_name": "ASL Roma",
+                    "ror": "https://ror.org/00eq8n589",
+                    "country_code": "IT",
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4210091363"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Erica Briones\u2010Vozmediano",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I15766328",
+                    "display_name": "Universitat de Lleida",
+                    "ror": "https://ror.org/050c3cw24",
+                    "country_code": "ES",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I15766328"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210133944",
+                    "display_name": "Biomedical Research Institute of Lleida",
+                    "ror": "https://ror.org/03mfyme49",
+                    "country_code": "ES",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210133944",
+                        "https://openalex.org/I4387153040"
+                    ]
+                },
+                {
+                    "id": null,
+                    "display_name": null,
+                    "ror": null,
+                    "country_code": null,
+                    "type": null,
+                    "lineage": []
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Jan M Stratil",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210114246",
+                    "display_name": "UMIT - Private Universit\u00e4t f\u00fcr Gesundheitswissenschaften, Medizinische Informatik und Technik",
+                    "ror": "https://ror.org/02d0kps43",
+                    "country_code": "AT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210114246"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Gaby Sroczynski",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210114246",
+                    "display_name": "UMIT - Private Universit\u00e4t f\u00fcr Gesundheitswissenschaften, Medizinische Informatik und Technik",
+                    "ror": "https://ror.org/02d0kps43",
+                    "country_code": "AT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210114246"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Cathryn Tonne",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I170486558",
+                    "display_name": "Pompeu Fabra University",
+                    "ror": "https://ror.org/04n0g0b29",
+                    "country_code": "ES",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I170486558"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210154894",
+                    "display_name": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red de Epidemiolog\u00eda y Salud P\u00fablica",
+                    "ror": "https://ror.org/050q0kv47",
+                    "country_code": "ES",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I2801357902",
+                        "https://openalex.org/I4210115082",
+                        "https://openalex.org/I4210154894",
+                        "https://openalex.org/I4387152914"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210148332",
+                    "display_name": "Barcelona Institute for Global Health",
+                    "ror": "https://ror.org/03hjgt059",
+                    "country_code": "ES",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210148332",
+                        "https://openalex.org/I4387153040"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Manuela De Sario",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210091363",
+                    "display_name": "ASL Roma",
+                    "ror": "https://ror.org/00eq8n589",
+                    "country_code": "IT",
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4210091363"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Ana Requena\u2010M\u00e9ndez",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I28166907",
+                    "display_name": "Karolinska Institutet",
+                    "ror": "https://ror.org/056d84691",
+                    "country_code": "SE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I28166907"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210115082",
+                    "display_name": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red",
+                    "ror": "https://ror.org/02g87qh62",
+                    "country_code": "ES",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I2801357902",
+                        "https://openalex.org/I4210115082",
+                        "https://openalex.org/I4387152914"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210148332",
+                    "display_name": "Barcelona Institute for Global Health",
+                    "ror": "https://ror.org/03hjgt059",
+                    "country_code": "ES",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210148332",
+                        "https://openalex.org/I4387153040"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2801357902",
+                    "display_name": "Instituto de Salud Carlos III",
+                    "ror": "https://ror.org/00ca2c886",
+                    "country_code": "ES",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I2801357902",
+                        "https://openalex.org/I4387152914"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.3390/ijerph16071090": [
+        {
+            "author_name": "Alessandro Messeri",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I45084792",
+                    "display_name": "University of Florence",
+                    "ror": "https://ror.org/04jr1s763",
+                    "country_code": "IT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I45084792"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Marco Morabito",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I45084792",
+                    "display_name": "University of Florence",
+                    "ror": "https://ror.org/04jr1s763",
+                    "country_code": "IT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I45084792"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210155236",
+                    "display_name": "National Research Council",
+                    "ror": "https://ror.org/04zaypm56",
+                    "country_code": "IT",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I4210155236"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210153575",
+                    "display_name": "Istituto di Biometeorologia",
+                    "ror": "https://ror.org/05m1yqp60",
+                    "country_code": "IT",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210153575",
+                        "https://openalex.org/I4210155236"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Michela Bonafede",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210119350",
+                    "display_name": "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro",
+                    "ror": "https://ror.org/01t264m74",
+                    "country_code": "IT",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210119350"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Marcella Bugani",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210119350",
+                    "display_name": "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro",
+                    "ror": "https://ror.org/01t264m74",
+                    "country_code": "IT",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210119350"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Miriam Levi",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4387153402",
+                    "display_name": "Regione Toscana",
+                    "ror": "https://ror.org/02r6c6d62",
+                    "country_code": null,
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4387153402"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Alberto Baldasseroni",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4387153402",
+                    "display_name": "Regione Toscana",
+                    "ror": "https://ror.org/02r6c6d62",
+                    "country_code": null,
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4387153402"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Alessandra Binazzi",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210119350",
+                    "display_name": "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro",
+                    "ror": "https://ror.org/01t264m74",
+                    "country_code": "IT",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210119350"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Bernardo Gozzini",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4387153402",
+                    "display_name": "Regione Toscana",
+                    "ror": "https://ror.org/02r6c6d62",
+                    "country_code": null,
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4387153402"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Simone Orlandini",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I45084792",
+                    "display_name": "University of Florence",
+                    "ror": "https://ror.org/04jr1s763",
+                    "country_code": "IT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I45084792"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Lars Nybo",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I124055696",
+                    "display_name": "University of Copenhagen",
+                    "ror": "https://ror.org/035b05819",
+                    "country_code": "DK",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I124055696"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Alessandro Marinaccio",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210119350",
+                    "display_name": "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro",
+                    "ror": "https://ror.org/01t264m74",
+                    "country_code": "IT",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210119350"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1016/j.annemergmed.2020.03.007": [
+        {
+            "author_name": "Hanni Stoklosa",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I1283280774",
+                    "display_name": "Brigham and Women's Hospital",
+                    "ror": "https://ror.org/04b6nzv94",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I1283280774",
+                        "https://openalex.org/I48633490"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210134579",
+                    "display_name": "Dana-Farber/Harvard Cancer Center",
+                    "ror": "https://ror.org/03pvyf116",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I136199984",
+                        "https://openalex.org/I4210117453",
+                        "https://openalex.org/I4210134579"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Nathan Kunzler",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I1283280774",
+                    "display_name": "Brigham and Women's Hospital",
+                    "ror": "https://ror.org/04b6nzv94",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I1283280774",
+                        "https://openalex.org/I48633490"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Zheng Ben",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I1283280774",
+                    "display_name": "Brigham and Women's Hospital",
+                    "ror": "https://ror.org/04b6nzv94",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I1283280774",
+                        "https://openalex.org/I48633490"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Juan Carlos Jimenez Luna",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I55732556",
+                    "display_name": "Arizona State University",
+                    "ror": "https://ror.org/03efmqc40",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I55732556"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Gonzalo Mart\u00ednez de Vedia",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I55732556",
+                    "display_name": "Arizona State University",
+                    "ror": "https://ror.org/03efmqc40",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I55732556"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Timothy B. Erickson",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I1283280774",
+                    "display_name": "Brigham and Women's Hospital",
+                    "ror": "https://ror.org/04b6nzv94",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I1283280774",
+                        "https://openalex.org/I48633490"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210134579",
+                    "display_name": "Dana-Farber/Harvard Cancer Center",
+                    "ror": "https://ror.org/03pvyf116",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I136199984",
+                        "https://openalex.org/I4210117453",
+                        "https://openalex.org/I4210134579"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.1159/000500853": [
+        {
+            "author_name": "Bandana Pradhan",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I155028946",
+                    "display_name": "Tribhuvan University",
+                    "ror": "https://ror.org/02rg1r889",
+                    "country_code": "NP",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I155028946"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Tord Kjellstr\u00f6m",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210101572",
+                    "display_name": "Centre for Technology Research & Innovation (Cyprus)",
+                    "ror": "https://ror.org/016hnw741",
+                    "country_code": "CY",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210101572"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I118347636",
+                    "display_name": "Australian National University",
+                    "ror": "https://ror.org/019wvm592",
+                    "country_code": "AU",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118347636"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Dan Atar",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I1281400175",
+                    "display_name": "Oslo University Hospital",
+                    "ror": "https://ror.org/00j9c2840",
+                    "country_code": "NO",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I1281400175"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I184942183",
+                    "display_name": "University of Oslo",
+                    "ror": "https://ror.org/01xtthb56",
+                    "country_code": "NO",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I184942183"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Puspa Sharma",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I155028946",
+                    "display_name": "Tribhuvan University",
+                    "ror": "https://ror.org/02rg1r889",
+                    "country_code": "NP",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I155028946"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Birendra Kayastha",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I2800730371",
+                    "display_name": "Government of Nepal",
+                    "ror": "https://ror.org/05gjrwv72",
+                    "country_code": "NP",
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I2800730371"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Gita Bhandari",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I155028946",
+                    "display_name": "Tribhuvan University",
+                    "ror": "https://ror.org/02rg1r889",
+                    "country_code": "NP",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I155028946"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Pushkar K. Pradhan",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I155028946",
+                    "display_name": "Tribhuvan University",
+                    "ror": "https://ror.org/02rg1r889",
+                    "country_code": "NP",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I155028946"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1136/oemed-2015-103332": [
+        {
+            "author_name": "Kai Zhang",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I919571938",
+                    "display_name": "The University of Texas Health Science Center at Houston",
+                    "ror": "https://ror.org/03gds6c39",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I919571938"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Rony F. Arauz",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I919571938",
+                    "display_name": "The University of Texas Health Science Center at Houston",
+                    "ror": "https://ror.org/03gds6c39",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I919571938"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Tsun-Hsuan Chen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I919571938",
+                    "display_name": "The University of Texas Health Science Center at Houston",
+                    "ror": "https://ror.org/03gds6c39",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I919571938"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sharon P. Cooper",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I45438204",
+                    "display_name": "The University of Texas at San Antonio",
+                    "ror": "https://ror.org/01kd65564",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I45438204"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1097/JOM.0000000000001650": [
+        {
+            "author_name": "Joseph G. Grzywacz",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210156274",
+                    "display_name": "St. Joseph Medical Center",
+                    "ror": "https://ror.org/052vt9742",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I14285509",
+                        "https://openalex.org/I2802797007",
+                        "https://openalex.org/I4210156274"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Melinda Gonzales\u2010Backen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Amy K. Liebman",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Antonio J. Mar\u00edn",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Maribel Trejo",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Cecilia Ordaz Gudino",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Jeannie Economos",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "J. Antonio Tovar-Aguilar",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210152799",
+                    "display_name": "Southeastern Health",
+                    "ror": "https://ror.org/05kbmt076",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210152799"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145884",
+                    "display_name": "Migrant Clinicians Network",
+                    "ror": "https://ror.org/04a0v2b96",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210145884"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.1080/10599240902824034": [
+        {
+            "author_name": "Paul K. Mills",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I67328108",
+                    "display_name": "California State University, Fresno",
+                    "ror": "https://ror.org/03enmdz06",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I67328108"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210167126",
+                    "display_name": "UCSF Helen Diller Family Comprehensive Cancer Center",
+                    "ror": "https://ror.org/05yndxy10",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I180670191",
+                        "https://openalex.org/I4210110664",
+                        "https://openalex.org/I4210167126"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I180670191",
+                    "display_name": "University of California, San Francisco",
+                    "ror": "https://ror.org/043mz5j54",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I180670191"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Jennifer L. Dodge",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I180670191",
+                    "display_name": "University of California, San Francisco",
+                    "ror": "https://ror.org/043mz5j54",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I180670191"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210167126",
+                    "display_name": "UCSF Helen Diller Family Comprehensive Cancer Center",
+                    "ror": "https://ror.org/05yndxy10",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I180670191",
+                        "https://openalex.org/I4210110664",
+                        "https://openalex.org/I4210167126"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I67328108",
+                    "display_name": "California State University, Fresno",
+                    "ror": "https://ror.org/03enmdz06",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I67328108"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Richard Yang",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210167126",
+                    "display_name": "UCSF Helen Diller Family Comprehensive Cancer Center",
+                    "ror": "https://ror.org/05yndxy10",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I180670191",
+                        "https://openalex.org/I4210110664",
+                        "https://openalex.org/I4210167126"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I67328108",
+                    "display_name": "California State University, Fresno",
+                    "ror": "https://ror.org/03enmdz06",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I67328108"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I180670191",
+                    "display_name": "University of California, San Francisco",
+                    "ror": "https://ror.org/043mz5j54",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I180670191"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.1186/s12889-024-20599-2": [
+        {
+            "author_name": "Luyang Wang",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210167212",
+                    "display_name": "Shandong Center for Disease Control and Prevention",
+                    "ror": "https://ror.org/027a61038",
+                    "country_code": "CN",
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I4210167212"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Yang Zhao",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210110309",
+                    "display_name": "The George Institute for Global Health",
+                    "ror": "https://ror.org/023331s46",
+                    "country_code": "AU",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4210110309"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210126319",
+                    "display_name": "Duke-NUS Medical School",
+                    "ror": "https://ror.org/02j1m6098",
+                    "country_code": "SG",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I165932596",
+                        "https://openalex.org/I170897317",
+                        "https://openalex.org/I4210126319"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I165932596",
+                    "display_name": "National University of Singapore",
+                    "ror": "https://ror.org/01tgyzw49",
+                    "country_code": "SG",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I165932596"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I31746571",
+                    "display_name": "UNSW Sydney",
+                    "ror": "https://ror.org/03r8z3t63",
+                    "country_code": "AU",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I31746571"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Guangcheng Wang",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Jikai Xia",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Yukun Shi",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210121261",
+                    "display_name": "Binzhou People's Hospital",
+                    "ror": "https://ror.org/01y8cpr39",
+                    "country_code": "CN",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210121261"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210118178",
+                    "display_name": "Yangzhou Polytechnic Institute",
+                    "ror": "https://ror.org/02grzhe48",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210118178"
+                    ]
+                },
+                {
+                    "id": null,
+                    "display_name": null,
+                    "ror": null,
+                    "country_code": null,
+                    "type": null,
+                    "lineage": []
+                },
+                {
+                    "id": "https://openalex.org/I4210119675",
+                    "display_name": "Binzhou Technician College",
+                    "ror": "https://ror.org/0274zyn92",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210119675"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Hongyu Li",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119675",
+                    "display_name": "Binzhou Technician College",
+                    "ror": "https://ror.org/0274zyn92",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210119675"
+                    ]
+                },
+                {
+                    "id": null,
+                    "display_name": null,
+                    "ror": null,
+                    "country_code": null,
+                    "type": null,
+                    "lineage": []
+                },
+                {
+                    "id": "https://openalex.org/I4210121261",
+                    "display_name": "Binzhou People's Hospital",
+                    "ror": "https://ror.org/01y8cpr39",
+                    "country_code": "CN",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210121261"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210118178",
+                    "display_name": "Yangzhou Polytechnic Institute",
+                    "ror": "https://ror.org/02grzhe48",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210118178"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Wenhui Gao",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Shijia Yuan",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Ronghang Liu",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Surong Zhao",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Chunlei Han",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I134841294",
+                    "display_name": "Binzhou Medical University",
+                    "ror": "https://ror.org/008w1vb37",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I134841294"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I151013683",
+                    "display_name": "Binzhou University",
+                    "ror": "https://ror.org/05frpfj73",
+                    "country_code": "CN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I151013683"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        }
+    ],
+    "10.1016/j.ijheh.2020.113625": [
+        {
+            "author_name": "Nicol\u00e1s L\u00f3pez-G\u00e1lvez",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Rietta Wagoner",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Robert A. Canales",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210131439",
+                    "display_name": "Applied Mathematics (United States)",
+                    "ror": "https://ror.org/03seew607",
+                    "country_code": "US",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210131439"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Jill de Zapi\u00e9n",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Antonia M. Calafat",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I1289490764",
+                    "display_name": "Centers for Disease Control and Prevention",
+                    "ror": "https://ror.org/042twtr12",
+                    "country_code": "US",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210092468",
+                    "display_name": "National Center for Environmental Health",
+                    "ror": "https://ror.org/00jc2kw33",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210092468"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Mar\u00eda Ospina",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210092468",
+                    "display_name": "National Center for Environmental Health",
+                    "ror": "https://ror.org/00jc2kw33",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210092468"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I1289490764",
+                    "display_name": "Centers for Disease Control and Prevention",
+                    "ror": "https://ror.org/042twtr12",
+                    "country_code": "US",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Cecilia Rosales",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Paloma I. Beamer",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.1177/2165079920934478": [
+        {
+            "author_name": "Daniel Smith",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I150468666",
+                    "display_name": "Emory University",
+                    "ror": "https://ror.org/03czfpz43",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I150468666"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Erin P. Ferranti",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I150468666",
+                    "display_name": "Emory University",
+                    "ror": "https://ror.org/03czfpz43",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I150468666"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Vicki Hertzberg",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I150468666",
+                    "display_name": "Emory University",
+                    "ror": "https://ror.org/03czfpz43",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I150468666"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Valerie Mac",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I150468666",
+                    "display_name": "Emory University",
+                    "ror": "https://ror.org/03czfpz43",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I150468666"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1353/hpu.2010.0790": [
+        {
+            "author_name": "Eric M. Hansen",
+            "author_position": "first",
+            "institutions": [],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Martin Donohoe",
+            "author_position": "last",
+            "institutions": [],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.14797/mdcvj.1478": [
+        {
+            "author_name": "Amin Makar",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I111088046",
+                    "display_name": "Boston University",
+                    "ror": "https://ror.org/05qwgg493",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I111088046"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Ali Al-Hemoud",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I2801549625",
+                    "display_name": "Kuwait Institute for Scientific Research",
+                    "ror": "https://ror.org/041tgg678",
+                    "country_code": "KW",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I2801549625"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Haitham Khraishah",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I58956616",
+                    "display_name": "Case Western Reserve University",
+                    "ror": "https://ror.org/051fd9666",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I58956616"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Jacob A. Berry",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210089612",
+                    "display_name": "United States Air Force",
+                    "ror": "https://ror.org/006gmme17",
+                    "country_code": "US",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I1330347796",
+                        "https://openalex.org/I4210089612",
+                        "https://openalex.org/I4210102105"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Barrak Alahmad",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        }
+    ],
+    "10.3389/fpubh.2022.782811": [
+        {
+            "author_name": "Moussa El Khayat",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Dana A. Halwani",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Layal Hneiny",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Ibrahim Alameddine",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Mustapha Haidar",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Rima R. Habib",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I98635879",
+                    "display_name": "American University of Beirut",
+                    "ror": "https://ror.org/04pznsd21",
+                    "country_code": "LB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I98635879"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.2105/AJPH.2012.301135": [
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Melinda F. Wiggins",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Haiying Chen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Werner E. Bischoff",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1016/j.envres.2021.111686": [
+        {
+            "author_name": "Nicol\u00e1s L\u00f3pez-G\u00e1lvez",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I26538001",
+                    "display_name": "San Diego State University",
+                    "ror": "https://ror.org/0264fdx42",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I26538001"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Rietta Wagoner",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Robert A. Canales",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210131439",
+                    "display_name": "Applied Mathematics (United States)",
+                    "ror": "https://ror.org/03seew607",
+                    "country_code": "US",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210131439"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Kacey C. Ernst",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Jefferey L. Burgess",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Jill de Zapi\u00e9n",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Cecilia Rosales",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Paloma I. Beamer",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I138006243",
+                    "display_name": "University of Arizona",
+                    "ror": "https://ror.org/03m2x1q45",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I138006243"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1136/bmjopen-2021-058712": [
+        {
+            "author_name": "Tracy Bonsu Osei",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I223822909",
+                    "display_name": "Heidelberg University",
+                    "ror": "https://ror.org/038t36y30",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I223822909"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802164966",
+                    "display_name": "University Hospital Heidelberg",
+                    "ror": "https://ror.org/013czdx64",
+                    "country_code": "DE",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I2802164966"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Isabel Mank",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I223822909",
+                    "display_name": "Heidelberg University",
+                    "ror": "https://ror.org/038t36y30",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I223822909"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802164966",
+                    "display_name": "University Hospital Heidelberg",
+                    "ror": "https://ror.org/013czdx64",
+                    "country_code": "DE",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I2802164966"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4387156203",
+                    "display_name": "DEval \u2013 Deutsches Evaluierungsinstitut der Entwicklungszusammenarbeit",
+                    "ror": "https://ror.org/04tmban63",
+                    "country_code": null,
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I4387156203"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I144428437",
+                    "display_name": "German Institute of Development and Sustainability",
+                    "ror": "https://ror.org/01t3zke88",
+                    "country_code": "DE",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I144428437"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Ra\u00efssa Sorgho",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I223822909",
+                    "display_name": "Heidelberg University",
+                    "ror": "https://ror.org/038t36y30",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I223822909"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802164966",
+                    "display_name": "University Hospital Heidelberg",
+                    "ror": "https://ror.org/013czdx64",
+                    "country_code": "DE",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I2802164966"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Patricia Nayna Schwerdtle",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I223822909",
+                    "display_name": "Heidelberg University",
+                    "ror": "https://ror.org/038t36y30",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I223822909"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802164966",
+                    "display_name": "University Hospital Heidelberg",
+                    "ror": "https://ror.org/013czdx64",
+                    "country_code": "DE",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I2802164966"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Claudia H\u00f6vener",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I24359323",
+                    "display_name": "Robert Koch Institute",
+                    "ror": "https://ror.org/01k5qnb77",
+                    "country_code": "DE",
+                    "type": "government",
+                    "lineage": [
+                        "https://openalex.org/I24359323"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Florian Fischer",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I7877124",
+                    "display_name": "Charit\u00e9 - Universit\u00e4tsmedizin Berlin",
+                    "ror": "https://ror.org/001w7jn25",
+                    "country_code": "DE",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I7877124"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I24227732",
+                    "display_name": "University of Applied Sciences Ravensburg-Weingarten",
+                    "ror": "https://ror.org/00s4rmz74",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I24227732"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Oliver Razum",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I20121455",
+                    "display_name": "Bielefeld University",
+                    "ror": "https://ror.org/02hpadn98",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I20121455"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        },
+        {
+            "author_name": "Ina Danquah",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I2802164966",
+                    "display_name": "University Hospital Heidelberg",
+                    "ror": "https://ror.org/013czdx64",
+                    "country_code": "DE",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I2802164966"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I223822909",
+                    "display_name": "Heidelberg University",
+                    "ror": "https://ror.org/038t36y30",
+                    "country_code": "DE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I223822909"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210162705",
+                    "display_name": "German Institute of Human Nutrition",
+                    "ror": "https://ror.org/05xdczy51",
+                    "country_code": "DE",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I315704651",
+                        "https://openalex.org/I4210162705"
+                    ]
+                }
+            ],
+            "primary_domain": "Social Sciences"
+        }
+    ],
+    "10.1080/1059924X.2019.1670312": [
+        {
+            "author_name": "John S. Luque",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I8248082",
+                    "display_name": "Florida Agricultural and Mechanical University",
+                    "ror": "https://ror.org/00c4wc133",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I8248082"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Alan Becker",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I8248082",
+                    "display_name": "Florida Agricultural and Mechanical University",
+                    "ror": "https://ror.org/00c4wc133",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I8248082"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Brian H. Bossak",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I204593131",
+                    "display_name": "College of Charleston",
+                    "ror": "https://ror.org/00390t168",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I204593131"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Joseph G. Grzywacz",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I103163165",
+                    "display_name": "Florida State University",
+                    "ror": "https://ror.org/05g3dte14",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I103163165"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "J. Antonio Tovar-Aguilar",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Yian Guo",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.3390/ijerph22010004": [
+        {
+            "author_name": "Davide Testa",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I145722265",
+                    "display_name": "University of Thessaly",
+                    "ror": "https://ror.org/04v4g9h31",
+                    "country_code": "GR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I145722265"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Jo\u00e3o P. Vale",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I182534213",
+                    "display_name": "Universidade do Porto",
+                    "ror": "https://ror.org/043pwc612",
+                    "country_code": "PT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I182534213"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Leonidas G. Ioannou",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I145722265",
+                    "display_name": "University of Thessaly",
+                    "ror": "https://ror.org/04v4g9h31",
+                    "country_code": "GR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I145722265"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Petros C. Dinas",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I145722265",
+                    "display_name": "University of Thessaly",
+                    "ror": "https://ror.org/04v4g9h31",
+                    "country_code": "GR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I145722265"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Tiago Sotto Mayor",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I182534213",
+                    "display_name": "Universidade do Porto",
+                    "ror": "https://ror.org/043pwc612",
+                    "country_code": "PT",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I182534213"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Kristine Hus\u00f8y Onarheim",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4432739",
+                    "display_name": "University of Bergen",
+                    "ror": "https://ror.org/03zga2b32",
+                    "country_code": "NO",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4432739"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Zahra Babar",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": null,
+                    "display_name": null,
+                    "ror": null,
+                    "country_code": null,
+                    "type": null,
+                    "lineage": []
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Sally Hargreaves",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I165862685",
+                    "display_name": "St George's, University of London",
+                    "ror": "https://ror.org/040f08y74",
+                    "country_code": "GB",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I124357947",
+                        "https://openalex.org/I165862685"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Andreas D. Flouris",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I145722265",
+                    "display_name": "University of Thessaly",
+                    "ror": "https://ror.org/04v4g9h31",
+                    "country_code": "GR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I145722265"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        }
+    ],
+    "10.1177/21650799221117273": [
+        {
+            "author_name": "Elizabeth Mizelle",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Kim L. Larson",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Linda P. Bolin",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Gregory D. Kearney",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1177/1048291120920571": [
+        {
+            "author_name": "Taylor J. Arnold",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Joanne C. Sandberg",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Jennifer W. Talton",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Dana C. Mora",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Gregory D. Kearney",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Haiying Chen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Melinda F. Wiggins",
+            "author_position": "middle",
+            "institutions": [],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Stephanie S. Daniel",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1016/j.envres.2024.118633": [
+        {
+            "author_name": "Chibuzor Abasilim",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I39422238",
+                    "display_name": "University of Illinois Chicago",
+                    "ror": "https://ror.org/02mpq6x41",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I39422238"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I157725225",
+                    "display_name": "University of Illinois Urbana-Champaign",
+                    "ror": "https://ror.org/047426m28",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I157725225"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Lee S. Friedman",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I157725225",
+                    "display_name": "University of Illinois Urbana-Champaign",
+                    "ror": "https://ror.org/047426m28",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I157725225"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I39422238",
+                    "display_name": "University of Illinois Chicago",
+                    "ror": "https://ror.org/02mpq6x41",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I39422238"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "M. Martin",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Dana Madigan",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I157725225",
+                    "display_name": "University of Illinois Urbana-Champaign",
+                    "ror": "https://ror.org/047426m28",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I157725225"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I39422238",
+                    "display_name": "University of Illinois Chicago",
+                    "ror": "https://ror.org/02mpq6x41",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I39422238"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "J. Garc\u00eda P\u00e9rez",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Mar\u00eda Castro Morera",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Antonio Tovar",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Fritz Roka",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I2801014300",
+                    "display_name": "Florida Gulf Coast University",
+                    "ror": "https://ror.org/05tc5bm31",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2801014300"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Nezahuacoyotl Xiuhtecutli",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Linda Forst",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I39422238",
+                    "display_name": "University of Illinois Chicago",
+                    "ror": "https://ror.org/02mpq6x41",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I39422238"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I157725225",
+                    "display_name": "University of Illinois Urbana-Champaign",
+                    "ror": "https://ror.org/047426m28",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I157725225"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Paul Monaghan",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        }
+    ],
+    "10.1177/10482911221078964": [
+        {
+            "author_name": "Elizabeth Mizelle",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Kim L. Larson",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Caroline Doherty",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210122322",
+                    "display_name": "Roanoke-Chowan Community College",
+                    "ror": "https://ror.org/030gep771",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I4210122322"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210145805",
+                    "display_name": "Community Health Center",
+                    "ror": "https://ror.org/05ewbqm54",
+                    "country_code": "US",
+                    "type": "healthcare",
+                    "lineage": [
+                        "https://openalex.org/I4210145805"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1080/1059924X.2015.1106377": [
+        {
+            "author_name": "Gregory D. Kearney",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Hui Hu",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I94062374",
+                    "display_name": "Florida College",
+                    "ror": "https://ror.org/010bgev76",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I94062374"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I33213144",
+                    "display_name": "University of Florida",
+                    "ror": "https://ror.org/02y3ad647",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I33213144"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Xiaohui Xu",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I91045830",
+                    "display_name": "Texas A&M University",
+                    "ror": "https://ror.org/01f5ytq51",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I91045830"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I125029298",
+                    "display_name": "Texas A&M Health Science Center",
+                    "ror": "https://ror.org/01tx6pn92",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I125029298",
+                        "https://openalex.org/I91045830"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Marla Hall",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Jo Anne G. Balanay",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I186335123",
+                    "display_name": "East Carolina University",
+                    "ror": "https://ror.org/01vx35703",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I186335123"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1007/s00484-017-1476-0": [
+        {
+            "author_name": "Karin Lundgren Kownacki",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I187531555",
+                    "display_name": "Lund University",
+                    "ror": "https://ror.org/012a77v79",
+                    "country_code": "SE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I187531555"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Siri M. Kjellberg",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I187531555",
+                    "display_name": "Lund University",
+                    "ror": "https://ror.org/012a77v79",
+                    "country_code": "SE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I187531555"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Pernille Gooch",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I187531555",
+                    "display_name": "Lund University",
+                    "ror": "https://ror.org/012a77v79",
+                    "country_code": "SE",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I187531555"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Marwa Dabaieh",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I154023281",
+                    "display_name": "British University in Egypt",
+                    "ror": "https://ror.org/0066fxv63",
+                    "country_code": "EG",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I154023281"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Latha Anandh",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I20107917",
+                    "display_name": "Sri Ramachandra Institute of Higher Education and Research",
+                    "ror": "https://ror.org/0108gdg43",
+                    "country_code": "IN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I20107917"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I34628043",
+                    "display_name": "AMET University",
+                    "ror": "https://ror.org/05dpv4c71",
+                    "country_code": "IN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I34628043"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Vidhya Venugopal",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I20107917",
+                    "display_name": "Sri Ramachandra Institute of Higher Education and Research",
+                    "ror": "https://ror.org/0108gdg43",
+                    "country_code": "IN",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I20107917"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.2105/AJPH.2005.075168": [
+        {
+            "author_name": "Sanjeeb Sapkota",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Harold W. Kohl",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Julie Gilchrist",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Jay McAuliffe",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Bruce Parks",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Bob England",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Tim Flood",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I203452408",
+                    "display_name": "Arizona Game and Fish Department",
+                    "ror": "https://ror.org/05r11v294",
+                    "country_code": "US",
+                    "type": "archive",
+                    "lineage": [
+                        "https://openalex.org/I203452408"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "C. Mack Sewell",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Dennis M. Perrotta",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Miguel Escobedo",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Corrine E. Stern",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "David Zane",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Kurt B. Nolte",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210088099",
+                    "display_name": "National Center for Injury Prevention and Control",
+                    "ror": "https://ror.org/0015x1k58",
+                    "country_code": "US",
+                    "type": "other",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210088099"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210113004",
+                    "display_name": "National Center for Chronic Disease Prevention and Health Promotion",
+                    "ror": "https://ror.org/021rths28",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1289490764",
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I4210113004"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        }
+    ],
+    "10.1111/j.1748-0361.2002.tb00917.x": [
+        {
+            "author_name": "Painela Rm",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1016/j.amepre.2010.07.008": [
+        {
+            "author_name": "Maria C. Mirabelli",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Rebecca Crain",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Joseph G. Grzywacz",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Erin N. Robinson",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Quirina M. Vallejos",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1080/1059924X.2018.1536572": [
+        {
+            "author_name": "John S. Luque",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I8248082",
+                    "display_name": "Florida Agricultural and Mechanical University",
+                    "ror": "https://ror.org/00c4wc133",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I8248082"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Brian H. Bossak",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I204593131",
+                    "display_name": "College of Charleston",
+                    "ror": "https://ror.org/00390t168",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I204593131"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Caroline Davila",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I153297377",
+                    "display_name": "Medical University of South Carolina",
+                    "ror": "https://ror.org/012jban78",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I153297377"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "J. Antonio Tovar-Aguilar",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210139657",
+                    "display_name": "Farmworker Association of Florida",
+                    "ror": "https://ror.org/04gdc7k94",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210139657"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.13031/2013.12348": [
+        {
+            "author_name": "T. A. Arcury",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "S. A. Quandt",
+            "author_position": "middle",
+            "institutions": [],
+            "primary_domain": "Life Sciences"
+        },
+        {
+            "author_name": "Shannon Simmons",
+            "author_position": "last",
+            "institutions": [],
+            "primary_domain": "Life Sciences"
+        }
+    ],
+    "10.1136/heartjnl-2024-324629": [
+        {
+            "author_name": "Chenqing Wang",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "David C. Christiani",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Ali Al-Hemoud",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I2801549625",
+                    "display_name": "Kuwait Institute for Scientific Research",
+                    "ror": "https://ror.org/041tgg678",
+                    "country_code": "KW",
+                    "type": "funder",
+                    "lineage": [
+                        "https://openalex.org/I2801549625"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Barrak Alahmad",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I136199984",
+                    "display_name": "Harvard University",
+                    "ror": "https://ror.org/03vek6s52",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I136199984"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.1111/j.1365-4632.2012.05833.x": [
+        {
+            "author_name": "Cheryl J. Gustafson",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Steven R. Feldman",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Scott Isom",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Haiying Chen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Chaya R. Spears",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        },
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Physical Sciences"
+        }
+    ],
+    "10.31729/jnma.4882": [
+        {
+            "author_name": "Sita Pokhrel",
+            "author_position": "first",
+            "institutions": [],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Ashima Ghimire",
+            "author_position": "middle",
+            "institutions": [],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Manisha Chhetry",
+            "author_position": "middle",
+            "institutions": [],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Sabina Lamichane",
+            "author_position": "middle",
+            "institutions": [],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Rupesh Kumar Shreewastav",
+            "author_position": "last",
+            "institutions": [],
+            "primary_domain": "Health Sciences"
+        }
+    ],
+    "10.1097/JOM.0000000000001982": [
+        {
+            "author_name": "Thomas A. Arcury",
+            "author_position": "first",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I118073183",
+                    "display_name": "Meharry Medical College",
+                    "ror": "https://ror.org/00k63dq23",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118073183"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119833",
+                    "display_name": "Southern Poverty Law Center",
+                    "ror": "https://ror.org/01vb24668",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210119833"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210114368",
+                    "display_name": "Danieli (Italy)",
+                    "ror": "https://ror.org/020pyx735",
+                    "country_code": "IT",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210114368"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210144228",
+                    "display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+                    "ror": "https://ror.org/04byxyr05",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I1299303238",
+                        "https://openalex.org/I4210144228"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802599936",
+                    "display_name": "Southern University Law Center",
+                    "ror": "https://ror.org/02q9fse63",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2802599936"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210120717",
+                    "display_name": "Faculty of Public Health",
+                    "ror": "https://ror.org/01zqv1s26",
+                    "country_code": "GB",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210120717"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I920381996",
+                    "display_name": "University of Puerto Rico at Carolina",
+                    "ror": "https://ror.org/05phyf558",
+                    "country_code": "PR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I200399037",
+                        "https://openalex.org/I920381996"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Sara A. Quandt",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I118073183",
+                    "display_name": "Meharry Medical College",
+                    "ror": "https://ror.org/00k63dq23",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118073183"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I920381996",
+                    "display_name": "University of Puerto Rico at Carolina",
+                    "ror": "https://ror.org/05phyf558",
+                    "country_code": "PR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I200399037",
+                        "https://openalex.org/I920381996"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210114368",
+                    "display_name": "Danieli (Italy)",
+                    "ror": "https://ror.org/020pyx735",
+                    "country_code": "IT",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210114368"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210120717",
+                    "display_name": "Faculty of Public Health",
+                    "ror": "https://ror.org/01zqv1s26",
+                    "country_code": "GB",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210120717"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119833",
+                    "display_name": "Southern Poverty Law Center",
+                    "ror": "https://ror.org/01vb24668",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210119833"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802599936",
+                    "display_name": "Southern University Law Center",
+                    "ror": "https://ror.org/02q9fse63",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2802599936"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210144228",
+                    "display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+                    "ror": "https://ror.org/04byxyr05",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I1299303238",
+                        "https://openalex.org/I4210144228"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Taylor J. Arnold",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210144228",
+                    "display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+                    "ror": "https://ror.org/04byxyr05",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I1299303238",
+                        "https://openalex.org/I4210144228"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210120717",
+                    "display_name": "Faculty of Public Health",
+                    "ror": "https://ror.org/01zqv1s26",
+                    "country_code": "GB",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210120717"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802599936",
+                    "display_name": "Southern University Law Center",
+                    "ror": "https://ror.org/02q9fse63",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2802599936"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119833",
+                    "display_name": "Southern Poverty Law Center",
+                    "ror": "https://ror.org/01vb24668",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210119833"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I118073183",
+                    "display_name": "Meharry Medical College",
+                    "ror": "https://ror.org/00k63dq23",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118073183"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I920381996",
+                    "display_name": "University of Puerto Rico at Carolina",
+                    "ror": "https://ror.org/05phyf558",
+                    "country_code": "PR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I200399037",
+                        "https://openalex.org/I920381996"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210114368",
+                    "display_name": "Danieli (Italy)",
+                    "ror": "https://ror.org/020pyx735",
+                    "country_code": "IT",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210114368"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Haiying Chen",
+            "author_position": "middle",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I920381996",
+                    "display_name": "University of Puerto Rico at Carolina",
+                    "ror": "https://ror.org/05phyf558",
+                    "country_code": "PR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I200399037",
+                        "https://openalex.org/I920381996"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119833",
+                    "display_name": "Southern Poverty Law Center",
+                    "ror": "https://ror.org/01vb24668",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210119833"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210114368",
+                    "display_name": "Danieli (Italy)",
+                    "ror": "https://ror.org/020pyx735",
+                    "country_code": "IT",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210114368"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802599936",
+                    "display_name": "Southern University Law Center",
+                    "ror": "https://ror.org/02q9fse63",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2802599936"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I118073183",
+                    "display_name": "Meharry Medical College",
+                    "ror": "https://ror.org/00k63dq23",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118073183"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210120717",
+                    "display_name": "Faculty of Public Health",
+                    "ror": "https://ror.org/01zqv1s26",
+                    "country_code": "GB",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210120717"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210144228",
+                    "display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+                    "ror": "https://ror.org/04byxyr05",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I1299303238",
+                        "https://openalex.org/I4210144228"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        },
+        {
+            "author_name": "Stephanie S. Daniel",
+            "author_position": "last",
+            "institutions": [
+                {
+                    "id": "https://openalex.org/I4210114368",
+                    "display_name": "Danieli (Italy)",
+                    "ror": "https://ror.org/020pyx735",
+                    "country_code": "IT",
+                    "type": "company",
+                    "lineage": [
+                        "https://openalex.org/I4210114368"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I47251452",
+                    "display_name": "Wake Forest University",
+                    "ror": "https://ror.org/0207ad724",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I47251452"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210119833",
+                    "display_name": "Southern Poverty Law Center",
+                    "ror": "https://ror.org/01vb24668",
+                    "country_code": "US",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210119833"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I920381996",
+                    "display_name": "University of Puerto Rico at Carolina",
+                    "ror": "https://ror.org/05phyf558",
+                    "country_code": "PR",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I200399037",
+                        "https://openalex.org/I920381996"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210144228",
+                    "display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+                    "ror": "https://ror.org/04byxyr05",
+                    "country_code": "US",
+                    "type": "facility",
+                    "lineage": [
+                        "https://openalex.org/I1299022934",
+                        "https://openalex.org/I1299303238",
+                        "https://openalex.org/I4210144228"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I4210120717",
+                    "display_name": "Faculty of Public Health",
+                    "ror": "https://ror.org/01zqv1s26",
+                    "country_code": "GB",
+                    "type": "nonprofit",
+                    "lineage": [
+                        "https://openalex.org/I4210120717"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I2802599936",
+                    "display_name": "Southern University Law Center",
+                    "ror": "https://ror.org/02q9fse63",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I2802599936"
+                    ]
+                },
+                {
+                    "id": "https://openalex.org/I118073183",
+                    "display_name": "Meharry Medical College",
+                    "ror": "https://ror.org/00k63dq23",
+                    "country_code": "US",
+                    "type": "education",
+                    "lineage": [
+                        "https://openalex.org/I118073183"
+                    ]
+                }
+            ],
+            "primary_domain": "Health Sciences"
+        }
+    ]
+}
